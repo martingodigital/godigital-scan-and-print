@@ -1,4 +1,4 @@
-# GoDigital Scan and Print
+# GoDigital Scan and Print for HP: Kurzanleitung
 
 Mit dieser App scannst und druckst du direkt vom Windows-PC aus. Du brauchst keine Herstellersoftware, kein Konto und kein Internet. Die App läuft ohne Cloud und ohne KI.
 
@@ -12,7 +12,7 @@ Mit dieser App scannst und druckst du direkt vom Windows-PC aus. Du brauchst kei
 
 ## Installieren
 
-1. Unter [Releases](../../releases/latest) die Datei `GoDigital-Scan-and-Print-Setup-….exe` herunterladen.
+1. Auf der GitHub-Seite rechts unter „Releases“ die neueste Fassung öffnen und die Datei `GoDigital-Scan-and-Print-Setup-….exe` herunterladen.
 2. Die Datei doppelt anklicken. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“. Das kommt, weil die App neu und nicht signiert ist. Auf „Weitere Informationen“ und dann „Trotzdem ausführen“ klicken.
 3. Den Schritten folgen. Administratorrechte sind nicht nötig.
 
@@ -36,6 +36,17 @@ Darunter steht die IP-Adresse des Druckers. Ist kein Drucker verbunden, steht do
    - „Dokument“ für Briefe, Rechnungen und Bescheide. Ist die Texterkennung eingeschaltet, liest die App Datum, Absender und Art des Schreibens und schlägt einen Dateinamen vor, z. B. `2026-12-03_Stadtwerke_Rechnung.pdf`. Mit Enter übernehmen oder vorher ändern.
 3. Auf „Scannen“ klicken. Liegen Blätter im Einzug, nimmt die App den Einzug, sonst das Glas. Vom Glas kannst du mehrere Seiten nacheinander in eine PDF scannen.
 
+### Beidseitig scannen
+
+Der Einzug des OfficeJet Pro 8120e liest nur eine Seite pro Blatt. Für beidseitige Vorlagen scannt die App deshalb in zwei Durchgängen:
+
+1. Unter „Seiten“ „Beidseitig“ wählen (die Quelle springt dabei auf „Einzug“) und den Stapel wie gewohnt einlegen.
+2. „Scannen“ anklicken. Der Einzug liest die Vorderseiten.
+3. Den Stapel aus der Ablage nehmen und genau so, wie er dort liegt, wieder in den Einzug legen. Nicht wenden und nicht umsortieren.
+4. „Rückseiten scannen“ anklicken. Die App sortiert die Seiten in die richtige Reihenfolge und lässt leere Rückseiten weg.
+
+Waren doch alle Rückseiten leer, reicht „Nur Vorderseiten speichern“.
+
 Die Scans landen in `Dokumente\GoDigital Scans`. Den Ordner kannst du unter „Einstellungen“ ändern.
 
 ## Drucken
@@ -57,4 +68,8 @@ Die App versucht es ohne Verbindung jede Minute von selbst erneut.
 
 ## Entfernen
 
-Windows-Einstellungen, „Apps“, „GoDigital Scan and Print“, „Deinstallieren“. Deine Scans bleiben dabei erhalten.
+Windows-Einstellungen, „Apps“, „GoDigital Scan and Print for HP“, „Deinstallieren“. Deine Scans bleiben dabei erhalten.
+
+---
+
+HP und OfficeJet sind Marken von HP Inc. Diese App ist kein Produkt von HP und wird von HP weder unterstützt noch geprüft.
